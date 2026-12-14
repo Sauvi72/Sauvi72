@@ -1,18 +1,37 @@
-# 💫 About Me:
-About Me<br><br>Currently working on<br>Web development projects and exploring AI<br><br>Looking to collaborate on<br>Open source and innovative tech projects<br><br>Currently learning<br>DSA, Advanced DSA, JavaScript, Backend Development and AI/ML<br><br>Ask me about<br>Web development, programming and AI<br><br>Fun fact<br>I love turning ideas into real projects.
+<a href="https://sauvi72.github.io/Snake_Game/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Sauvi72/Sauvi72/main/assets/snake-cover.png">
+    <img src="https://raw.githubusercontent.com/Sauvi72/Sauvi72/main/assets/snake-cover.gif" width="100%" alt="Saurav Kumar • Web development and competitive programming. Play my Snake game.">
+  </picture>
+</a>
 
+I’m **Saurav**. I build web apps in Python and JavaScript, contribute to open source, and solve contest problems in C++. Two things I’ve been working on lately are helping teachers follow student pull requests and making groundwater data easier to look up.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/saurav-kumar-ab0b1b380/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:krsauvi2@gmail.com) 
+## Selected projects
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Sauvi72&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Sauvi72&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Sauvi72&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+| Project | What you can do with it |
+| :--- | :--- |
+| **[GitTrack](https://github.com/Sauvi72/GitTrack)** | Follow a class’s pull requests across GitHub, see which ones merged, and export the results to CSV. Built with React, TypeScript, and FastAPI. |
+| **[Jal Sathi](https://github.com/Sauvi72/jal-sathi)** | Ask about groundwater levels in India by voice or WhatsApp. The Python assistant looks up monitoring-well data from the Central Ground Water Board. |
+| **[Snake](https://sauvi72.github.io/Snake_Game/)** | Start a round and steer with the arrow keys. The [JavaScript source](https://github.com/Sauvi72/Snake_Game) handles movement, collisions, and scoring. |
+
+## Open source
+
+<details>
+<summary><strong>Inside a merged BeeWare fix</strong> · macOS app packaging</summary>
+
+Notarizing a macOS app can take long enough that a developer needs to resume packaging later. I changed Briefcase to keep a copy of the app bundle in `dist/` and added tests for resuming after the build directory has been deleted.
+
+[Read the patch and code review →](https://github.com/beeware/briefcase/pull/3164)
+
+</details>
+
+## Competitive programming
+
+I keep [C++ solutions from contests](https://github.com/Sauvi72/DSA_contests) on GitHub. You can also explore my submissions and activity on each platform.
+
+[**Codeforces** · sauvi_72](https://codeforces.com/profile/sauvi_72) &nbsp; / &nbsp; [**LeetCode** · sauvi72](https://leetcode.com/u/sauvi72/) &nbsp; / &nbsp; [**CodeChef** · sauvi_72](https://www.codechef.com/users/sauvi_72)
 
 ---
-[![](https://komarev.com/ghpvc/?username=Sauvi72&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+I’m open to collaborating on Python tools and web apps. [LinkedIn](https://www.linkedin.com/in/saurav-kumar-ab0b1b380/) · [Email me](mailto:krsauvi2@gmail.com)
