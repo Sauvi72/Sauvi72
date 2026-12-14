@@ -28,15 +28,45 @@ label(32,174,18,'public commits','#cfdbdf')
 label(32,222,31,str(sum(days[d.isoformat()]>0 for d in dates)),'#eff8fa')
 label(32,248,18,'active days','#cfdbdf')
 label(32,348,16,f'{start:%d %b} – {today:%d %b %Y} · UTC','#b9cbd1')
+towers = []
 for i,d in enumerate(dates):
     week,day=divmod(i,7)
     x,y=520+week*31-day*26,105+week*11+day*14
     n=days[d.isoformat()]
     h=2+round(63*(n/max(1,max(days.values(),default=0)))**0.65)
+    towers.append((x+2, y-h+11, n))
     parts.append(f'<g><title>{d}: {n} commits</title>')
     for points,color in [(f'{x-25},{y-h+13} {x+5},{y-h+23} {x+5},{y+23} {x-25},{y+13}','#388963'),(f'{x+5},{y-h+23} {x+30},{y-h+10} {x+30},{y+10} {x+5},{y+23}','#266048'),(f'{x},{y-h} {x+30},{y-h+10} {x+5},{y-h+23} {x-25},{y-h+13}','#97eda9' if n else '#33464d')]:
         parts.append(f'<polygon points="{points}" fill="{color}" stroke="#16292b" stroke-width="1"/>')
     parts.append('</g>')
+# Visit raised tiles from left to right, then hop back along the same route.
+stops = sorted(t for t in towers if t[2]) or sorted(towers)
+stops = [stops[round(i*(len(stops)-1)/5)] for i in range(6)]
+route = stops + stops[-2:0:-1]
+poses = []
+for i, (x, y, _) in enumerate(route):
+    nx, ny, _ = route[(i+1) % len(route)]
+    for tick in range(13):
+        t = max(0, (tick-3)/10)
+        lift = 4*t*(1-t)*(25+abs(ny-y)*0.48)
+        px, py = x+(nx-x)*t, y+(ny-y)*t-lift
+        poses.append(f'translate({px:.1f}px,{py:.1f}px)')
+poses.append(poses[0])
+keys = ''.join(f'{100*i/(len(poses)-1):.3f}%{{transform:{pose}}}' for i,pose in enumerate(poses))
+parts.append('<style>@keyframes hop{' + keys + '}.hamster{transform:' + poses[0] +
+             ';animation:hop 10s linear infinite}@media(prefers-reduced-motion:reduce){.hamster{animation:none}}</style>')
+parts.append('''<g class="hamster"><title>A little golden hamster hopping across the calendar</title>
+<g stroke="#523729" stroke-width="1.1">
+<ellipse cx="-12" cy="-7" rx="3" ry="2.6" fill="#ffdcad"/>
+<ellipse cx="-1" cy="-9" rx="12" ry="9" fill="#eab16b"/>
+<circle cx="1" cy="-17" r="3.8" fill="#edb773"/>
+<circle cx="9" cy="-16" r="3.3" fill="#edb773"/>
+<path d="M-3 -10 Q-4 -18 5 -18 Q13 -18 14 -10 Q18 -5 11 -3 Q0 0 -3 -10Z" fill="#ffd699"/>
+</g><circle cx="1" cy="-17.5" r="1.9" fill="#efa69a"/>
+<ellipse cx="6" cy="-7" rx="6" ry="4" fill="#fff0cc"/>
+<circle cx="9" cy="-12" r="1.8" fill="#312925"/><circle cx="9.5" cy="-12.6" r=".6" fill="white"/>
+<circle cx="14" cy="-9" r="1.3" fill="#694037"/><ellipse cx="4" cy="-9" rx="2" ry="1" fill="#efaca0"/>
+<g fill="#ffcbac" stroke="#694b3b" stroke-width=".8"><ellipse cx="-6" cy="-1.5" rx="3" ry="1.5"/><ellipse cx="6" cy="-1.5" rx="2.7" ry="1.5"/></g></g>''')
 label(520,352,15,'Each tile is one day · Taller towers mean more commits','#c4d9d3')
 Path('assets/activity.svg').write_text(''.join(parts)+'</g></svg>')
 rows=['# Daily public commits','',f'GitHub-attributed commits by UTC date, through {today}.','','| Date | Day | Commits |','|---|---|---:|']
