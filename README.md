@@ -1,9 +1,16 @@
-<a href="https://sauvi72.github.io/Snake_Game/">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Sauvi72/Sauvi72/main/assets/snake-cover.png">
-    <img src="https://raw.githubusercontent.com/Sauvi72/Sauvi72/main/assets/snake-cover.gif" width="100%" alt="Saurav Kumar • Web development and competitive programming. Play my Snake game.">
-  </picture>
-</a>
+[![Saurav Kumar’s 3D public commit calendar](assets/activity.svg)](activity.md)
+
+[Explore daily commit counts →](activity.md)
+
+## Competitive programming
+
+| Platform | Contest rating | Problems solved |
+| :--- | ---: | ---: |
+| [Codeforces](https://codeforces.com/profile/sauvi_72) | 885 · peak 1031 | 128 |
+| [CodeChef](https://www.codechef.com/users/sauvi_72) | 1354 · Division 4 | 81 |
+| [LeetCode](https://leetcode.com/u/sauvi72/) | Unrated | 197 |
+
+LeetCode breakdown · **116** easy · **74** medium · **7** hard. Stats checked 14 Dec 2026. [Browse my C++ contest solutions →](https://github.com/Sauvi72/DSA_contests)
 
 I’m **Saurav**. I build web apps in Python and JavaScript, contribute to open source, and solve contest problems in C++. Two things I’ve been working on lately are helping teachers follow student pull requests and making groundwater data easier to look up.
 
@@ -13,7 +20,6 @@ I’m **Saurav**. I build web apps in Python and JavaScript, contribute to open 
 | :--- | :--- |
 | **[GitTrack](https://github.com/Sauvi72/GitTrack)** | Follow a class’s pull requests across GitHub, see which ones merged, and export the results to CSV. Built with React, TypeScript, and FastAPI. |
 | **[Jal Sathi](https://github.com/Sauvi72/jal-sathi)** | Ask about groundwater levels in India by voice or WhatsApp. The Python assistant looks up monitoring-well data from the Central Ground Water Board. |
-| **[Snake](https://sauvi72.github.io/Snake_Game/)** | Start a round and steer with the arrow keys. The [JavaScript source](https://github.com/Sauvi72/Snake_Game) handles movement, collisions, and scoring. |
 
 ## Open source
 
@@ -25,12 +31,6 @@ Notarizing a macOS app can take long enough that a developer needs to resume pac
 [Read the patch and code review →](https://github.com/beeware/briefcase/pull/3164)
 
 </details>
-
-## Competitive programming
-
-I keep [C++ solutions from contests](https://github.com/Sauvi72/DSA_contests) on GitHub. You can also explore my submissions and activity on each platform.
-
-[**Codeforces** · sauvi_72](https://codeforces.com/profile/sauvi_72) &nbsp; / &nbsp; [**LeetCode** · sauvi72](https://leetcode.com/u/sauvi72/) &nbsp; / &nbsp; [**CodeChef** · sauvi_72](https://www.codechef.com/users/sauvi_72)
 
 ---
 
