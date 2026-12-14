@@ -1,4 +1,4 @@
-[![Saurav Kumar’s 3D public commit calendar](assets/activity.svg)](activity.md)
+[![Saurav Kumar’s 3D public commit calendar with a hopping golden hamster](assets/hamster-calendar.svg)](activity.md)
 
 [Explore daily commit counts →](activity.md)
 

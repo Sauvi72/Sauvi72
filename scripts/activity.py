@@ -55,7 +55,8 @@ poses.append(poses[0])
 keys = ''.join(f'{100*i/(len(poses)-1):.3f}%{{transform:{pose}}}' for i,pose in enumerate(poses))
 parts.append('<style>@keyframes hop{' + keys + '}.hamster{transform:' + poses[0] +
              ';animation:hop 10s linear infinite}@media(prefers-reduced-motion:reduce){.hamster{animation:none}}</style>')
-parts.append('''<g class="hamster"><title>A little golden hamster hopping across the calendar</title>
+parts.append(f'<g class="hamster" transform="translate({route[0][0]} {route[0][1]})"><g transform="scale(1.55)">')
+parts.append('''<title>A little golden hamster hopping across the calendar</title>
 <g stroke="#523729" stroke-width="1.1">
 <ellipse cx="-12" cy="-7" rx="3" ry="2.6" fill="#ffdcad"/>
 <ellipse cx="-1" cy="-9" rx="12" ry="9" fill="#eab16b"/>
@@ -66,9 +67,9 @@ parts.append('''<g class="hamster"><title>A little golden hamster hopping across
 <ellipse cx="6" cy="-7" rx="6" ry="4" fill="#fff0cc"/>
 <circle cx="9" cy="-12" r="1.8" fill="#312925"/><circle cx="9.5" cy="-12.6" r=".6" fill="white"/>
 <circle cx="14" cy="-9" r="1.3" fill="#694037"/><ellipse cx="4" cy="-9" rx="2" ry="1" fill="#efaca0"/>
-<g fill="#ffcbac" stroke="#694b3b" stroke-width=".8"><ellipse cx="-6" cy="-1.5" rx="3" ry="1.5"/><ellipse cx="6" cy="-1.5" rx="2.7" ry="1.5"/></g></g>''')
+<g fill="#ffcbac" stroke="#694b3b" stroke-width=".8"><ellipse cx="-6" cy="-1.5" rx="3" ry="1.5"/><ellipse cx="6" cy="-1.5" rx="2.7" ry="1.5"/></g></g></g>''')
 label(520,352,15,'Each tile is one day · Taller towers mean more commits','#c4d9d3')
-Path('assets/activity.svg').write_text(''.join(parts)+'</g></svg>')
+Path('assets/hamster-calendar.svg').write_text(''.join(parts)+'</g></svg>')
 rows=['# Daily public commits','',f'GitHub-attributed commits by UTC date, through {today}.','','| Date | Day | Commits |','|---|---|---:|']
 rows.extend(f'| {d} | {d:%A} | {days[d.isoformat()]} |' for d in reversed(dates))
 Path('activity.md').write_text('\n'.join(rows)+'\n')
