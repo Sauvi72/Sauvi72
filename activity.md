@@ -1,9 +1,10 @@
 # Daily public commits
 
-GitHub-attributed commits by UTC date, through 2026-12-30.
+GitHub-attributed commits by UTC date, through 2026-12-31.
 
 | Date | Day | Commits |
 |---|---|---:|
+| 2026-12-31 | Thursday | 0 |
 | 2026-12-30 | Wednesday | 0 |
 | 2026-12-29 | Tuesday | 2 |
 | 2026-12-28 | Monday | 13 |
